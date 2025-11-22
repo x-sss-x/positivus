@@ -1,5 +1,11 @@
+import { Header } from "./components/header";
+
 function App() {
-  return <div className="text-6xl">Welcome to Positivus</div>;
+  return (
+    <main>
+      <Header />
+    </main>
+  );
 }
 
 export default App;
